@@ -1,0 +1,111 @@
+/* Reset Dasar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f1ea;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.table-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header h3 {
+    color: #c67c4e;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9em;
+}
+
+header h1 {
+    margin: 5px 0 20px 0;
+    color: #4a3427;
+}
+
+/* Tombol Tambah */
+.btn-tambah {
+    display: inline-block;
+    background-color: #c67c4e;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-tambah:hover {
+    background-color: #a3633b;
+}
+
+/* Styling Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 8px;
+    overflow: hidden; /* Agar border radius terlihat */
+}
+
+table thead {
+    background-color: #c67c4e;
+    color: white;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9f6f2;
+}
+
+table tbody tr:hover {
+    background-color: #f2e8df;
+}
+
+/* Tombol Aksi */
+.btn-edit {
+    color: #c67c4e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-hapus {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-edit:hover, .btn-hapus:hover {
+    text-decoration: underline;
+}
+
+/* Footer & Link */
+.total-data {
+    margin-top: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #4a3427;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    color: #c67c4e;
+}
